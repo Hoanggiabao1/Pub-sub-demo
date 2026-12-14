@@ -1,1 +1,5 @@
 Private/*
+send.py
+receive.py
+__pycache__/
+.venv/
