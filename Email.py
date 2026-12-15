@@ -4,7 +4,7 @@ import json
 RABBITMQ_HOST = "localhost"
 REGISTRATION_EXCHANGE = "dang_ky"
 EXCHANGE_TYPE = "fanout"
-EMAIL_QUEUE = "queue"
+EMAIL_QUEUE = "email_queue"
 UTF_8_ENCODING = "utf-8"
 
 STUDENT_ID_FIELD = "student_id"
