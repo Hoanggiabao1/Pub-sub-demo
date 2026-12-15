@@ -81,7 +81,7 @@ Không.Tạo `SiSo.py` đã với queue riêng `siso_queue` và bind queue đó 
 
 ### 5. Một thông báo gửi hai lần thì Học phí có bị cộng hai lần không?
 
-Có. Chạy `HocPhi.py`, sau đó chạy `python .\DangKy.py 4`. Học phí chỉ được cộng 2 lần.
+Có. Chạy `HocPhi.py`, sau đó chạy `python .\DangKy.py 4`. Học phí được cộng 2 lần.
 <p align="center">
   <img src="Anh_bang_chung/Hinh5.1.png" alt="alt text" width="48%">
   <img src="Anh_bang_chung/Hinh5.2.png" alt="alt text" width="48%">
